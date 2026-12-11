@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KitPro | Actualización de materiales</title><link rel="stylesheet" href="styles.css"></head>
+<body>
+<header><div class="logo">❄ <b>KitPro</b></div><div><span class="dot"></span> <span id="updatedLabel">Lista inicial</span></div></header>
+<nav><button class="tab active" data-tab="kits">Kits de instalación</button><button class="tab" data-tab="materials">Materiales</button><button class="tab" data-tab="admin">Administración del comercio</button></nav>
+<main>
+<section id="kits" class="view active">
+ <div class="hero"><div><small>CONSULTA PARA INSTALADORES</small><h1>Kits de materiales</h1><p>Los precios de venta son fijos; el costo de materiales se actualiza automáticamente.</p></div><div class="heroicon">🧰</div></div>
+ <div class="callout">Los kits son referencias predefinidas según la lista compartida por el comercio. La composición se puede revisar y ajustar desde Administración.</div>
+ <div id="kitCards" class="kitgrid"></div>
+</section>
+<section id="materials" class="view">
+ <div class="heading"><div><small>CATÁLOGO</small><h1>Materiales y precios</h1><p>Catálogo completo de materiales y precios vigentes, agrupados por categoría.</p></div><input id="filter" placeholder="Buscar material..."></div>
+ <div id="materialGroups"></div>
+</section>
+<section id="admin" class="view">
+ <div class="heading"><div><small>PANEL DEL COMERCIO</small><h1>Actualizar precios</h1><p>Modificá solamente lo que aumentó. Los kits se recalculan automáticamente.</p></div><span class="tag">Demostración local · V8</span></div>
+ <div id="status" class="save-status" aria-live="polite">Los cambios se guardan en este navegador.</div><div class="admin-grid">
+  <article class="panel"><h2>1. Cobre por kilo</h2><p>El precio por kilo se aplica a todos los diámetros. Los gramos por metro se configuran por medida.</p>
+   <label>Precio del cobre por kg ($)<input id="copperPrice" type="number" min="0" step="1"></label>
+   <div class="tablewrap"><table><thead><tr><th>Medida</th><th>Gramos por metro</th></tr></thead><tbody id="copperRows"></tbody></table></div>
+   <button id="saveCopper" class="primary">Guardar cobre</button>
+  </article>
+  <article class="panel"><h2>2. Gases por kilo</h2><p>Actualizá únicamente el gas que cambió.</p><div id="gasRows"></div><button id="addGas" class="secondary">＋ Agregar gas</button><button id="saveGas" class="primary">Guardar gases</button>
+  </article>
+ </div>
+ <article class="panel"><div class="row"><div><h2>3. Otros materiales</h2><p>Precios por unidad, metro, juego o kit según corresponda.</p></div><button id="saveMaterials" class="primary">Guardar materiales</button></div>
+ <div class="tablewrap"><table><thead><tr><th>Material</th><th>Unidad</th><th>Precio ($)</th></tr></thead><tbody id="productRows"></tbody></table></div></article>
+ <article class="panel"><div class="row"><div><h2>4. Composición de los kits</h2><p>Las cantidades y materiales se pueden modificar. No se inventa una composición definitiva: revisá los componentes con el comercio.</p></div></div>
+ <div id="recipeEditors"></div><button id="saveRecipes" class="primary">Guardar composición de kits</button></article>
+ <article class="panel"><h2>5. Precios de venta de los kits</h2><p>Estos precios son fijos y los administra el comercio. No cambian cuando se actualizan los materiales.</p>
+ <div id="kitPriceEditors"></div><button id="saveKitPrices" class="primary">Guardar precios de venta</button>
+ <p class="hint">El costo de materiales se calcula por separado. La diferencia es una referencia y no representa necesariamente la ganancia neta.</p>
+ </article>
+ <div class="actions"><button id="reset" class="danger">Restaurar datos de demostración</button></div>
+</section>
+</main><footer>KitPro · Prototipo de actualización de listas</footer><script src="app.js"></script></body></html>

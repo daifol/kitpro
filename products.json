@@ -1,0 +1,247 @@
+[
+  {
+    "id": "fund14",
+    "name": "Funda 1/4",
+    "price": 1500,
+    "unit": "unidad",
+    "category": "Fundas"
+  },
+  {
+    "id": "fund38",
+    "name": "Funda 3/8",
+    "price": 1800,
+    "unit": "unidad",
+    "category": "Fundas"
+  },
+  {
+    "id": "fund12",
+    "name": "Funda 1/2",
+    "price": 2200,
+    "unit": "unidad",
+    "category": "Fundas"
+  },
+  {
+    "id": "fund58",
+    "name": "Funda 5/8",
+    "price": 2500,
+    "unit": "unidad",
+    "category": "Fundas"
+  },
+  {
+    "id": "fund34",
+    "name": "Funda 3/4",
+    "price": 3000,
+    "unit": "unidad",
+    "category": "Fundas"
+  },
+  {
+    "id": "cinta2aadh",
+    "name": "Cinta 2A con adhesivo",
+    "price": 5000,
+    "unit": "unidad",
+    "category": "Cintas"
+  },
+  {
+    "id": "cintatacadh",
+    "name": "Cinta TACSA con adhesivo",
+    "price": 6500,
+    "unit": "unidad",
+    "category": "Cintas"
+  },
+  {
+    "id": "cintacomun",
+    "name": "Cinta común sin adhesivo",
+    "price": 3000,
+    "unit": "unidad",
+    "category": "Cintas"
+  },
+  {
+    "id": "cinta2asin",
+    "name": "Cinta 2A sin adhesivo",
+    "price": null,
+    "unit": "unidad",
+    "category": "Cintas"
+  },
+  {
+    "id": "cintatacsin",
+    "name": "Cinta TACSA sin adhesivo",
+    "price": 5000,
+    "unit": "unidad",
+    "category": "Cintas"
+  },
+  {
+    "id": "mang12",
+    "name": "Manguera cristal 1/2",
+    "price": 1800,
+    "unit": "metro",
+    "category": "Mangueras"
+  },
+  {
+    "id": "mang58",
+    "name": "Manguera cristal 5/8",
+    "price": 2200,
+    "unit": "metro",
+    "category": "Mangueras"
+  },
+  {
+    "id": "mens42",
+    "name": "Ménsula 42 cm común",
+    "price": 16000,
+    "unit": "unidad",
+    "category": "Ménsulas"
+  },
+  {
+    "id": "mens42r",
+    "name": "Ménsula 42 cm reforzada",
+    "price": null,
+    "unit": "unidad",
+    "category": "Ménsulas"
+  },
+  {
+    "id": "mens52",
+    "name": "Ménsula 52 cm",
+    "price": 18000,
+    "unit": "unidad",
+    "category": "Ménsulas"
+  },
+  {
+    "id": "mens52r",
+    "name": "Ménsula 52 cm reforzada",
+    "price": null,
+    "unit": "unidad",
+    "category": "Ménsulas"
+  },
+  {
+    "id": "mens62",
+    "name": "Ménsula 62 cm",
+    "price": 29000,
+    "unit": "unidad",
+    "category": "Ménsulas"
+  },
+  {
+    "id": "mens72",
+    "name": "Ménsula 72 cm",
+    "price": 35000,
+    "unit": "unidad",
+    "category": "Ménsulas"
+  },
+  {
+    "id": "mens80",
+    "name": "Ménsula 80 cm",
+    "price": 48000,
+    "unit": "unidad",
+    "category": "Ménsulas"
+  },
+  {
+    "id": "cableu25",
+    "name": "Cable unipolar 2,5 mm",
+    "price": 1100,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cableu4",
+    "name": "Cable unipolar 4 mm",
+    "price": 1700,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable215",
+    "name": "Cable tipo taller 2 x 1,5",
+    "price": 1900,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable225",
+    "name": "Cable tipo taller 2 x 2,5",
+    "price": 2900,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable315",
+    "name": "Cable tipo taller 3 x 1,5",
+    "price": 2500,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable325",
+    "name": "Cable tipo taller 3 x 2,5",
+    "price": 4000,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable415",
+    "name": "Cable tipo taller 4 x 1,5",
+    "price": 3100,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable425",
+    "name": "Cable tipo taller 4 x 2,5",
+    "price": 5200,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable515",
+    "name": "Cable tipo taller 5 x 1,5",
+    "price": 4000,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cablecomb",
+    "name": "Cable T/T combinado 2x1,5+3x0,75",
+    "price": 3600,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "cable525",
+    "name": "Cable tipo taller 5 x 2,5",
+    "price": 6700,
+    "unit": "metro",
+    "category": "Cables"
+  },
+  {
+    "id": "kitorn",
+    "name": "Kit tornillos para instalación",
+    "price": 2500,
+    "unit": "kit",
+    "category": "Accesorios"
+  },
+  {
+    "id": "tacosgoma",
+    "name": "4 tacos de goma sueltos",
+    "price": 1000,
+    "unit": "juego",
+    "category": "Accesorios"
+  },
+  {
+    "id": "tacospiso",
+    "name": "Tacos para piso",
+    "price": 2500,
+    "unit": "juego",
+    "category": "Accesorios"
+  },
+  {
+    "id": "tacosmens",
+    "name": "Tacos para ménsula con tornillos",
+    "price": 2500,
+    "unit": "juego",
+    "category": "Accesorios"
+  },
+  {
+    "id": "luna",
+    "name": "1/2 luna",
+    "price": 1000,
+    "unit": "unidad",
+    "category": "Accesorios"
+  }
+]
