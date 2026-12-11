@@ -2,3 +2,5 @@ KitPro V8
 Abrir index.html después de extraer el ZIP.
 Precios de venta fijos editables en Administración, sección 5. Los costos de materiales se recalculan por separado. La diferencia no es ganancia neta.
 Prototipo local: los cambios se guardan en el navegador, sin sincronización ni autenticación.
+
+V9: calculadora de compra con cantidades, kits y WhatsApp. Los precios siguen guardados localmente. La selección se reinicia al recargar. Subir los cinco archivos a la raíz del repositorio.
